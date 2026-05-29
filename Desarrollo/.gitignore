@@ -1,0 +1,13 @@
+```text
+    # Entornos
+    .env
+    .venv/
+    node_modules/
+    __pycache__/
+    *.pyc
+    
+    # Sistema
+    .DS_Store
+    
+    # Docker
+    data/
